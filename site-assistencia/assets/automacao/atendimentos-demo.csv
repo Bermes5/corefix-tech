@@ -1,0 +1,13 @@
+﻿os;data;cliente;equipamento;servico;tecnico;status;valor;pagamento
+OS-1001;02/12/2026;Cliente Alfa;Split;Instalação;Técnico A;Concluída;650,00;Pago
+OS-1002;03/12/2026;Cliente Beta;Câmara fria;Preventiva;Técnico B;Concluída;420,00;Pago
+OS-1003;04/12/2026;Cliente Gama;Split;Higienização;Técnico A;Concluída;180,00;Pago
+OS-1004;07/12/2026;Cliente Delta;Balcão refrigerado;Corretiva;Técnico C;Concluída;480,00;Pago
+OS-1005;09/12/2026;Cliente Épsilon;Cassete;Preventiva;Técnico B;Concluída;350,00;Pendente
+OS-1006;11/12/2026;Cliente Zeta;Câmara fria;Corretiva;Técnico C;Concluída;790,00;Pendente
+OS-1007;14/12/2026;Cliente Eta;Split;Higienização;Técnico A;Concluída;200,00;Pago
+OS-1008;16/12/2026;Cliente Teta;Split;Instalação;Técnico A;Agendada;550,00;Não aplicável
+OS-1009;18/12/2026;Cliente Iota;Câmara fria;Preventiva;Técnico B;Em andamento;440,00;Não aplicável
+OS-1010;21/12/2026;Cliente Capa;Split;Corretiva;Técnico C;Agendada;300,00;Não aplicável
+OS-1011;22/12/2026;Cliente Lambda;VRF;Preventiva;Técnico B;Em andamento;600,00;Não aplicável
+OS-1012;23/12/2026;Cliente Mi;Split;Higienização;Técnico A;Cancelada;0,00;Não aplicável
