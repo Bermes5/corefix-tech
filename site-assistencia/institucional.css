@@ -25,3 +25,5 @@
 @media(max-width:800px){.inst-grid,.inst-gallery{grid-template-columns:1fr}.inst-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:550px){.inst-cards{grid-template-columns:1fr}.inst-feature strong{float:none;display:block}.inst-actions .button{max-width:100%;overflow-wrap:anywhere}}
 .institutional .inst-actions .button-header{display:inline-flex}
+
+.inspect-video{display:block;width:100%;max-width:960px;aspect-ratio:16/9;background:var(--navy);border-radius:var(--round)}
